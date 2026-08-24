@@ -3,6 +3,10 @@ node_modules/
 jspm_packages/
 web_modules/
 
+# VAPID keys
+vapid_private.key
+vapid_public.key
+
 # Logs
 logs
 *.log
@@ -36,10 +40,6 @@ bower_components
 
 # node-gyp compilation folder (https://github.com/nodejs/node-gyp)
 build/Release
-
-# Dependency directories for Noble
-node_modules/
-jspm_packages/
 
 # Optional npm cache directory
 .npm
